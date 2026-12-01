@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Outputs & caches
+outputs/
+third_party/
+checkpoints/
+data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.ply
+*.npz
+.cache/
+.DS_Store
