@@ -36,7 +36,7 @@ Splat4D couples multi-view image diffusion, feed-forward 4D Gaussian initializat
 Run the automated setup script (uses `uv` if installed, otherwise standard `venv` + `pip`):
 
 ```bash
-git clone https://github.com/mhyqwe/splat4d.git
+git clone https://github.com/Visual-AI/splat4d.git
 cd splat4d
 bash setup.sh
 source .venv/bin/activate
