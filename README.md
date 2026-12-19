@@ -1,4 +1,8 @@
-# Splat4D: Diffusion-Enhanced 4D Gaussian Splatting
+# Splat4D: Diffusion-Enhanced 4D Gaussian Splatting for Temporally and Spatially Consistent Content Creation
+
+Minghao Yin, Yukang Cao, Songyou Peng, Kai Han
+
+**SIGGRAPH 2025** | [Project Page](https://visual-ai.github.io/splat4d/) | [arXiv](https://arxiv.org/abs/2508.07557) | [PDF](https://arxiv.org/pdf/2508.07557)
 
 A modular, end-to-end PyTorch framework for **temporally and spatially consistent 4D content generation** from monocular video, single images, or text prompts.
 
@@ -196,6 +200,17 @@ splat4d/
 ├── pyproject.toml
 ├── requirements.txt
 └── setup.sh
+```
+
+## Citation
+
+```bibtex
+@inproceedings{Yin2025Splat4D,
+  author    = {Minghao Yin and Yukang Cao and Songyou Peng and Kai Han},
+  title     = {Splat4D: Diffusion-Enhanced 4D Gaussian Splatting for Temporally and Spatially Consistent Content Creation},
+  booktitle = {SIGGRAPH},
+  year      = {2025},
+}
 ```
 
 ## Acknowledgements
